@@ -3,9 +3,9 @@
 **An Offline-First, Device-Agnostic Android Sign Language Input Method (IME) for the Voice-First AI Era**
 
 > [!IMPORTANT]
-> **Pre-Judging Notice — First 16–20 Hour Initial Plan (4-Day Pre-Hackathon Execution & Startup Blueprint)**
+> **Pre-Judging Notice — First 16–20 dec. Initial Plan (4-Day Pre-Hackathon Execution & Startup Blueprint)**
 >
-> This document represents our **initial 16–20 hour pre-hackathon architecture and execution plan** prepared for **pre-judging**. It defines the exact, verifiable system we are capable of building end-to-end in a **focused 4-day (96-hour) sprint before the main competition begins**—which we will then refine, benchmark, and push further during the actual hackathon.
+> This document represents our **initial 16 to 20 dec. pre-hackathon architecture and execution plan** prepared for **pre-judging**. It defines the exact, verifiable system we are capable of building end-to-end in a **focused 4-day (96-hour) sprint before the main competition begins**—which we will then refine, benchmark, and push further during the actual hackathon.
 >
 > Beyond the hackathon, **SignKey Edge** is being built as a **startup-grade, cutting-edge Edge-AI accessibility technology**: transforming any everyday Android smartphone into a zero-cloud, OS-level sign language keyboard and AI interface with global commercial and humanitarian scale.
 
